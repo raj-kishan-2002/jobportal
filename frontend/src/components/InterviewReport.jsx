@@ -70,7 +70,7 @@ const InterviewReport = () => {
   const handleDownloadResume = async () => {
     try {
       setIsDownloading(true);
-      await deleteReport(interviewId);
+      await getResumePdf(interviewId);
     } catch (error) {
       toast.error(error.message);
     } finally {
